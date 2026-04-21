@@ -1,0 +1,18 @@
+# Builds the Vite/React SPA and bakes it into a Caddy image.
+# Caddy serves /srv statically and reverse-proxies /api /auth /connect to the
+# api container (see Caddyfile).
+
+FROM node:20-alpine AS build
+WORKDIR /app
+COPY web/admin-ui/package*.json ./
+RUN npm ci
+COPY web/admin-ui/ .
+# In production the API is same-origin (Caddy proxies). Leave these empty.
+ENV VITE_API_BASE=""
+ENV VITE_AUTH_AUTHORITY=""
+RUN npm run build
+
+FROM caddy:2-alpine
+COPY --from=build /app/dist /srv
+COPY deploy/Caddyfile /etc/caddy/Caddyfile
+EXPOSE 80 443

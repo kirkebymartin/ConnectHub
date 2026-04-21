@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConnectHub.Api/ConnectHub.Api.csproj" />
+    <Project Path="src/ConnectHub.Application/ConnectHub.Application.csproj" />
+    <Project Path="src/ConnectHub.Core/ConnectHub.Core.csproj" />
+    <Project Path="src/ConnectHub.Infrastructure/ConnectHub.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ConnectHub.Tests/ConnectHub.Tests.csproj" />
+  </Folder>
+</Solution>

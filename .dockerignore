@@ -1,0 +1,16 @@
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/.vs
+**/.vscode
+**/.idea
+**/.git
+**/.github
+**/.env
+**/.env.*
+!/.env.example
+**/*.user
+**/*.suo
+**/TestResults
+deploy/.env

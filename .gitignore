@@ -1,0 +1,29 @@
+# Build output
+**/bin/
+**/obj/
+**/dist/
+**/TestResults/
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Node / frontend
+web/admin-ui/node_modules/
+web/admin-ui/.vite/
+
+# Environment & secrets — never commit filled-in values
+deploy/.env
+*.env.local
+.env.local
+.env.*.local
+
+# OS detritus
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log

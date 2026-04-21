@@ -1,0 +1,443 @@
+{
+  "app": {
+    "title": "ConnectHub",
+    "signIn": "Log ind",
+    "signOut": "Log ud",
+    "signingIn": "Logger ind…",
+    "language": "Sprog"
+  },
+  "nav": {
+    "dashboard": "Oversigt",
+    "municipalities": "Kommuner",
+    "applicationSystems": "Fagsystemer",
+    "connections": "Forbindelser",
+    "apiClients": "API-klienter",
+    "users": "Brugere",
+    "billing": "Fakturering"
+  },
+  "common": {
+    "save": "Gem",
+    "cancel": "Annullér",
+    "delete": "Slet",
+    "edit": "Rediger",
+    "add": "Tilføj",
+    "create": "Opret",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "active": "Aktiv",
+    "inactive": "Inaktiv",
+    "disabled": "Deaktiveret",
+    "enable": "Aktivér",
+    "disable": "Deaktivér",
+    "rotate": "Rotér",
+    "on": "Til",
+    "off": "Fra",
+    "none": "Ingen",
+    "never": "Aldrig",
+    "status": "Status",
+    "name": "Navn",
+    "description": "Beskrivelse",
+    "email": "E-mail",
+    "password": "Adgangskode",
+    "displayName": "Visningsnavn",
+    "loading": "Indlæser…",
+    "notFound": "Ikke fundet",
+    "close": "Luk",
+    "actions": "Handlinger",
+    "failed": "Handlingen mislykkedes",
+    "deleteConfirm": "Slet",
+    "deletedMessage": "Slettet",
+    "updatedMessage": "Opdateret",
+    "createdMessage": "Oprettet"
+  },
+  "status": {
+    "0": "Kladde",
+    "1": "Aktiv",
+    "2": "Pauseret",
+    "3": "Deaktiveret",
+    "4": "Fejl"
+  },
+  "transport": {
+    "1": "REST/JSON",
+    "2": "Webhook (modtag)",
+    "3": "Webhook (send)",
+    "4": "SFTP"
+  },
+  "auth": {
+    "0": "Ingen",
+    "1": "API-nøgle",
+    "2": "Basic",
+    "3": "OAuth2 CC",
+    "4": "Bearer",
+    "5": "PASETO"
+  },
+  "login": {
+    "title": "ConnectHub",
+    "submit": "Log ind",
+    "failed": "Login mislykkedes",
+    "seededHint": "Standard-admin: <c>admin@connecthub.local</c> / <c>ChangeMe!123</c>",
+    "invalidEmail": "Ugyldig e-mailadresse",
+    "passwordMin": "Mindst 8 tegn"
+  },
+  "dashboard": {
+    "title": "Oversigt",
+    "municipalities": "Kommuner",
+    "connections": "Forbindelser",
+    "activeConnections": "Aktive forbindelser",
+    "trafficTitle": "Top 10 mest brugte forbindelser",
+    "trafficWindow": "Seneste {{days}} dage",
+    "windowLabel": "Tidsvindue",
+    "window7": "Seneste 7 dage",
+    "window30": "Seneste 30 dage",
+    "window90": "Seneste 90 dage",
+    "totalTransfers": "Samlet antal overførsler: {{count}}",
+    "noTraffic": "Ingen overførsler i den valgte periode.",
+    "seriesSuccess": "Succes",
+    "seriesFailed": "Fejl"
+  },
+  "municipalities": {
+    "title": "Kommuner",
+    "addButton": "Tilføj kommune",
+    "modalTitle": "Ny kommune",
+    "columns": {
+      "name": "Navn",
+      "code": "Kode",
+      "contact": "Kontakt",
+      "status": "Status"
+    },
+    "fields": {
+      "name": "Navn",
+      "code": "Kode",
+      "contactEmail": "Kontakt-e-mail"
+    },
+    "createdMessage": "Kommune oprettet"
+  },
+  "applicationSystems": {
+    "title": "Fagsystemer",
+    "addButton": "Tilføj system",
+    "modalTitleNew": "Nyt fagsystem",
+    "modalTitleEdit": "Rediger {{name}}",
+    "columns": {
+      "name": "Navn",
+      "vendor": "Leverandør",
+      "transport": "Transport",
+      "auth": "Auth",
+      "origin": "Oprindelse"
+    },
+    "fields": {
+      "name": "Navn",
+      "vendor": "Leverandør",
+      "description": "Beskrivelse",
+      "defaultTransport": "Standard-transport",
+      "defaultAuth": "Standard-auth-metode",
+      "defaultBaseUrl": "Standard-base-URL"
+    },
+    "origin": {
+      "builtIn": "Indbygget",
+      "custom": "Brugerdefineret"
+    },
+    "deleteConfirmTitle": "Slet \"{{name}}\"?",
+    "deleteConfirmBody": "Indbyggede systemer og systemer som er i brug i en forbindelse, kan ikke slettes.",
+    "deleteFailed": "Sletning mislykkedes",
+    "missingTitle": "Mangler titel"
+  },
+  "connections": {
+    "title": "Forbindelser",
+    "newButton": "Ny forbindelse",
+    "newTitle": "Ny forbindelse",
+    "edit": "Rediger forbindelse",
+    "activate": "Aktivér",
+    "deleteConfirmTitle": "Slet \"{{name}}\"?",
+    "deleteConfirmBody": "Dette fjerner forbindelsen, alle dens flows og overførselshistorikken.",
+    "columns": {
+      "name": "Navn",
+      "source": "Kilde",
+      "target": "Mål",
+      "flows": "Flows",
+      "status": "Status"
+    },
+    "fields": {
+      "municipality": "Kommune",
+      "name": "Navn",
+      "description": "Beskrivelse",
+      "sourceSystem": "Kildesystem",
+      "sourceTransport": "Kilde-transport",
+      "sourceApiClient": "Kilde-API-klient",
+      "sourceApiClientDesc": "PASETO’ens subject skal matche denne klients client_id.",
+      "targetSystem": "Målsystem",
+      "targetTransport": "Mål-transport",
+      "targetBaseUrl": "Mål-base-URL",
+      "targetApiClient": "Mål-API-klient",
+      "targetApiClientDesc": "Bruges som subject i PASETO’en som ConnectHub vedhæfter ved udgående kald.",
+      "pricingPlan": "Prisplan",
+      "billingPeriod": "Faktureringsperiode",
+      "targetTokenUrl": "JWT-token-URL (valgfri)",
+      "targetTokenUrlDesc": "Hvis udfyldt, henter ConnectHub en JWT fra denne URL med mål-API-klientens legitimation (OAuth2 client_credentials) og vedhæfter den som Bearer i stedet for at udstede en PASETO. Token cachelagres indtil det udløber.",
+      "sftpHost": "SFTP-host",
+      "sftpPort": "Port",
+      "sftpPath": "Sti til filer",
+      "sftpUsername": "Brugernavn",
+      "sftpPassword": "Adgangskode (lad stå tom for at bevare nuværende)",
+      "sftpPasswordSet": "En adgangskode er gemt; indtast en ny for at erstatte den.",
+      "sftpPrivateKey": "SSH privat nøgle (PEM, valgfri)",
+      "sftpPrivateKeyDesc": "Hvis både adgangskode og nøgle er sat, forsøges nøglen først.",
+      "sftpPrivateKeySet": "En privat nøgle er gemt; indsæt en ny for at erstatte den."
+    },
+    "sftpHeading": "SFTP-indstillinger",
+    "sourceHeading": "Kilde (systemet der kalder brokeren)",
+    "targetHeading": "Mål (systemet brokeren videresender til)",
+    "noClientsTitle": "Ingen aktive API-klienter for denne kommune",
+    "noClientsBody": "Opret mindst én API-klient for denne kommune (på siden <b>API-klienter</b>) før du konfigurerer en forbindelse — legitimationen vælges herfra.",
+    "clientPickHint": "API-klienter er begrænset til den valgte kommune. Klienter knyttet til et bestemt fagsystem vises kun for dét system; kommune-globale klienter vises for alle systemer.",
+    "cardSource": "Kilde",
+    "cardTarget": "Mål",
+    "cardBroker": "Broker-endpoint",
+    "cardClient": "klient: {{name}}",
+    "pickClientPlaceholder": "Vælg en registreret klient",
+    "createdMessage": "Forbindelse oprettet",
+    "updatedMessage": "Forbindelse opdateret",
+    "deletedMessage": "Forbindelse slettet",
+    "activatedMessage": "Aktiveret",
+    "updateFailed": "Opdatering mislykkedes",
+    "createFailed": "Oprettelse mislykkedes"
+  },
+  "flows": {
+    "title": "Flows",
+    "addButton": "Tilføj flow",
+    "modalTitleNew": "Tilføj flow",
+    "modalTitleEdit": "Rediger {{name}}",
+    "deleteConfirmTitle": "Slet flow \"{{name}}\"?",
+    "columns": {
+      "name": "Navn",
+      "source": "Kilde",
+      "target": "Mål",
+      "enabled": "Aktiveret"
+    },
+    "fields": {
+      "name": "Navn",
+      "sourceMethod": "Kilde-metode",
+      "sourcePath": "Kilde-sti",
+      "targetMethod": "Mål-metode",
+      "targetPath": "Mål-sti",
+      "transform": "Transformation (valgfri JSON felt-mapping)",
+      "enabled": "Aktiveret"
+    },
+    "addedMessage": "Flow tilføjet",
+    "updatedMessage": "Flow opdateret",
+    "deletedMessage": "Flow slettet"
+  },
+  "transfers": {
+    "tabLabel": "Seneste overførsler",
+    "columns": {
+      "when": "Tidspunkt",
+      "path": "Sti",
+      "status": "Status",
+      "http": "HTTP",
+      "duration": "Varighed",
+      "correlation": "Korrelations-ID"
+    }
+  },
+  "apiClients": {
+    "title": "API-klienter",
+    "newButton": "Ny klient",
+    "newTitle": "Ny API-klient",
+    "editTitle": "Rediger {{clientId}}",
+    "columns": {
+      "displayName": "Visningsnavn",
+      "clientId": "Client ID",
+      "municipality": "Kommune",
+      "applicationSystem": "Fagsystem",
+      "lastUsed": "Sidst brugt",
+      "status": "Status"
+    },
+    "fields": {
+      "municipality": "Kommune",
+      "applicationSystem": "Fagsystem (valgfrit)",
+      "displayName": "Visningsnavn",
+      "allowedScopes": "Tilladte scopes",
+      "clientId": "Client ID (udfyldes automatisk hvis tom)",
+      "active": "Aktiv"
+    },
+    "secretModalTitle": "Gem client-secret",
+    "secretAlert": "Dette er eneste gang du ser denne secret. Kopiér den nu og opbevar den sikkert — hvis du roterer, udstedes en ny.",
+    "copyButton": "Kopiér secret",
+    "secretField": "Client secret",
+    "createdMessage": "API-klient oprettet — gem secret nu",
+    "rotatedMessage": "Secret roteret — gem den nu",
+    "deletedMessage": "API-klient slettet",
+    "updatedMessage": "Opdateret",
+    "deleteConfirmTitle": "Slet \"{{name}}\"?",
+    "deleteConfirmBody": "Dette fjerner klient-legitimationen permanent. Applikationer der bruger den, kan ikke længere hente et token."
+  },
+  "billing": {
+    "title": "Fakturering",
+    "tabs": {
+      "overview": "Oversigt",
+      "plans": "Prisplaner",
+      "invoices": "Fakturaer",
+      "paymentMethod": "Betalingsmetode"
+    },
+    "overviewTitle": "Aktuel forbrug og omkostninger",
+    "generatedAt": "Opdateret: {{time}}",
+    "totalMonthly": "Samlet månedlig pris",
+    "totalYearly": "Samlet årlig pris",
+    "municipalityTotal": "I alt {{price}} / måned",
+    "noData": "Der er endnu ingen forbindelser at fakturere.",
+    "columns": {
+      "connection": "Forbindelse",
+      "plan": "Prisplan",
+      "period": "Periode",
+      "tier": "Trin",
+      "usage": "Forbrug i perioden",
+      "price": "Pris",
+      "status": "Status"
+    },
+    "period": {
+      "1": "Månedlig",
+      "2": "Årlig"
+    },
+    "tierLabel": "{{min}} – {{max}}",
+    "tierUnlimited": "{{min}}+",
+    "noPlan": "Ingen plan valgt",
+    "overLimit": "Over grænsen",
+    "withinLimit": "Inden for grænse"
+  },
+  "invoices": {
+    "title": "Fakturaer",
+    "generate": "Generér faktura",
+    "generateTitle": "Ny faktura",
+    "send": "Send",
+    "markPaid": "Markér som betalt",
+    "cancel": "Annullér",
+    "download": "Download",
+    "noInvoices": "Der er endnu ingen fakturaer.",
+    "columns": {
+      "number": "Nummer",
+      "municipality": "Kommune",
+      "issued": "Udstedt",
+      "due": "Forfald",
+      "period": "Periode",
+      "total": "Beløb",
+      "status": "Status"
+    },
+    "status": {
+      "0": "Kladde",
+      "1": "Udstedt",
+      "2": "Sendt",
+      "3": "Betalt",
+      "4": "Forfalden",
+      "5": "Annulleret"
+    },
+    "fields": {
+      "municipality": "Kommune",
+      "billingPeriod": "Faktureringsperiode",
+      "periodStart": "Periode start (valgfri)",
+      "periodEnd": "Periode slut (valgfri)"
+    },
+    "lineHeader": "Linjer",
+    "lineColumns": {
+      "description": "Beskrivelse",
+      "quantity": "Antal",
+      "unitPrice": "Enhedspris",
+      "total": "I alt"
+    },
+    "summary": {
+      "subtotal": "Subtotal",
+      "vat": "Moms ({{rate}}%)",
+      "total": "I alt"
+    },
+    "delivery": "Leveringsnote: {{note}}",
+    "generatedMessage": "Faktura oprettet",
+    "sentMessage": "Faktura sendt",
+    "paidMessage": "Faktura markeret som betalt",
+    "cancelledMessage": "Faktura annulleret",
+    "noPlans": "Kommunen har ingen forbindelser med prisplan for den valgte periode."
+  },
+  "paymentMethod": {
+    "title": "Betalingsmetode",
+    "description": "Vælg hvordan denne kommune faktureres for sine forbindelser.",
+    "method": "Betalingsmetode",
+    "types": {
+      "1": "Faktura",
+      "2": "Betalingskort",
+      "3": "Bankoverførsel"
+    },
+    "invoice": {
+      "email": "Faktura-e-mail",
+      "address": "Faktureringsadresse",
+      "reference": "PO / EAN / CVR-reference"
+    },
+    "card": {
+      "holder": "Kortindehaver",
+      "last4": "Sidste 4 cifre",
+      "expiryMonth": "Udløbsmåned",
+      "expiryYear": "Udløbsår",
+      "note": "Vi gemmer aldrig fulde kortnumre. Brug en betalingsgateway til faktisk kortopkrævning."
+    },
+    "bank": {
+      "registration": "Registreringsnr.",
+      "account": "Kontonummer"
+    },
+    "selectMunicipality": "Vælg kommune",
+    "saveSuccess": "Betalingsmetode gemt",
+    "noMethod": "Ingen betalingsmetode registreret endnu."
+  },
+  "plans": {
+    "title": "Prisplaner",
+    "description": "Kataloget over trin som kan vælges per forbindelse.",
+    "newButton": "Ny plan",
+    "modalTitleNew": "Ny prisplan",
+    "modalTitleEdit": "Rediger {{name}}",
+    "columns": {
+      "name": "Navn",
+      "range": "Overførselsområde",
+      "monthly": "Månedlig",
+      "yearly": "Årlig",
+      "currency": "Valuta",
+      "status": "Status",
+      "used": "Anvendt af"
+    },
+    "fields": {
+      "name": "Navn",
+      "description": "Beskrivelse",
+      "minTransfers": "Min. overførsler",
+      "maxTransfers": "Maks. overførsler (tom = ubegrænset)",
+      "monthlyPrice": "Månedlig pris",
+      "yearlyPrice": "Årlig pris",
+      "currency": "Valuta",
+      "active": "Aktiv"
+    },
+    "createdMessage": "Prisplan oprettet",
+    "updatedMessage": "Prisplan opdateret",
+    "deletedMessage": "Prisplan slettet",
+    "deleteConfirmTitle": "Slet \"{{name}}\"?",
+    "deleteConfirmBody": "Planer som er tilknyttet forbindelser kan ikke slettes. Deaktiver dem i stedet.",
+    "deleteInUse": "Planen er i brug på mindst én forbindelse.",
+    "usedByCount": "{{count}} forbindelser"
+  },
+  "users": {
+    "title": "Brugere",
+    "subtitle": "Mennesker der logger ind i administrations-UI’et. Applikations-legitimation håndteres separat på API-klient-siden.",
+    "newButton": "Ny bruger",
+    "newTitle": "Ny bruger",
+    "columns": {
+      "email": "E-mail",
+      "name": "Navn",
+      "municipality": "Kommune",
+      "roles": "Roller",
+      "status": "Status"
+    },
+    "fields": {
+      "email": "E-mail",
+      "password": "Adgangskode",
+      "displayName": "Visningsnavn",
+      "municipality": "Kommune",
+      "municipalityDesc": "Lad være tom for tværgående administratorer (kun SystemAdmin)",
+      "roles": "Roller"
+    },
+    "createdMessage": "Bruger oprettet",
+    "disabledMessage": "Bruger deaktiveret",
+    "enabledMessage": "Bruger aktiveret",
+    "createFailed": "Oprettelse af bruger mislykkedes"
+  }
+}

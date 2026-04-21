@@ -1,0 +1,442 @@
+{
+  "app": {
+    "title": "ConnectHub",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signingIn": "Signing in…",
+    "language": "Language"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "municipalities": "Municipalities",
+    "applicationSystems": "Application systems",
+    "connections": "Connections",
+    "apiClients": "API Identity clients",
+    "users": "Users",
+    "billing": "Billing"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "create": "Create",
+    "copy": "Copy",
+    "copied": "Copied",
+    "active": "Active",
+    "inactive": "Inactive",
+    "disabled": "Disabled",
+    "enable": "Enable",
+    "disable": "Disable",
+    "rotate": "Rotate",
+    "on": "On",
+    "off": "Off",
+    "none": "None",
+    "never": "never",
+    "status": "Status",
+    "name": "Name",
+    "description": "Description",
+    "email": "Email",
+    "password": "Password",
+    "displayName": "Display name",
+    "loading": "Loading…",
+    "notFound": "Not found",
+    "close": "Close",
+    "actions": "Actions",
+    "failed": "Action failed",
+    "deleteConfirm": "Delete",
+    "deletedMessage": "Deleted",
+    "updatedMessage": "Updated",
+    "createdMessage": "Created"
+  },
+  "status": {
+    "0": "Draft",
+    "1": "Active",
+    "2": "Paused",
+    "3": "Disabled",
+    "4": "Error"
+  },
+  "transport": {
+    "1": "REST/JSON",
+    "2": "Webhook (receive)",
+    "3": "Webhook (send)",
+    "4": "SFTP"
+  },
+  "auth": {
+    "0": "None",
+    "1": "API Key",
+    "2": "Basic",
+    "3": "OAuth2 CC",
+    "4": "Bearer",
+    "5": "PASETO"
+  },
+  "login": {
+    "title": "ConnectHub",
+    "submit": "Sign in",
+    "failed": "Login failed",
+    "seededHint": "Default seeded admin: <c>admin@connecthub.local</c> / <c>ChangeMe!123</c>",
+    "invalidEmail": "Valid email required",
+    "passwordMin": "Min 8 characters"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "municipalities": "Municipalities",
+    "connections": "Connections",
+    "activeConnections": "Active connections",
+    "trafficTitle": "Top 10 most used connections",
+    "trafficWindow": "Last {{days}} days",
+    "windowLabel": "Time window",
+    "window7": "Last 7 days",
+    "window30": "Last 30 days",
+    "window90": "Last 90 days",
+    "totalTransfers": "Total transfers: {{count}}",
+    "noTraffic": "No transfers in the selected window.",
+    "seriesSuccess": "Success",
+    "seriesFailed": "Failed"
+  },
+  "municipalities": {
+    "title": "Municipalities",
+    "addButton": "Add municipality",
+    "modalTitle": "New municipality",
+    "columns": {
+      "name": "Name",
+      "code": "Code",
+      "contact": "Contact",
+      "status": "Status"
+    },
+    "fields": {
+      "name": "Name",
+      "code": "Code",
+      "contactEmail": "Contact email"
+    },
+    "createdMessage": "Municipality created"
+  },
+  "applicationSystems": {
+    "title": "Application systems",
+    "addButton": "Add system",
+    "modalTitleNew": "New application system",
+    "modalTitleEdit": "Edit {{name}}",
+    "columns": {
+      "name": "Name",
+      "vendor": "Vendor",
+      "transport": "Transport",
+      "auth": "Auth",
+      "origin": "Origin"
+    },
+    "fields": {
+      "name": "Name",
+      "vendor": "Vendor",
+      "description": "Description",
+      "defaultTransport": "Default transport",
+      "defaultAuth": "Default auth method",
+      "defaultBaseUrl": "Default base URL"
+    },
+    "origin": {
+      "builtIn": "Built-in",
+      "custom": "Custom"
+    },
+    "deleteConfirmTitle": "Delete \"{{name}}\"?",
+    "deleteConfirmBody": "Built-in systems and systems referenced by a connection can't be deleted.",
+    "deleteFailed": "Delete failed",
+    "missingTitle": "Missing title"
+  },
+  "connections": {
+    "title": "Connections",
+    "newButton": "New connection",
+    "newTitle": "New connection",
+    "edit": "Edit connection",
+    "activate": "Activate",
+    "deleteConfirmTitle": "Delete \"{{name}}\"?",
+    "deleteConfirmBody": "This removes the connection, all its flows, and transfer history.",
+    "columns": {
+      "name": "Name",
+      "source": "Source",
+      "target": "Target",
+      "flows": "Flows",
+      "status": "Status"
+    },
+    "fields": {
+      "municipality": "Municipality",
+      "name": "Name",
+      "description": "Description",
+      "sourceSystem": "Source system",
+      "sourceTransport": "Source transport",
+      "sourceApiClient": "Source API client",
+      "sourceApiClientDesc": "The PASETO's subject must match this client's client_id.",
+      "targetSystem": "Target system",
+      "targetTransport": "Target transport",
+      "targetBaseUrl": "Target base URL",
+      "targetApiClient": "Target API client",
+      "targetApiClientDesc": "Used as the subject of the PASETO ConnectHub attaches on outbound calls.",
+      "pricingPlan": "Pricing plan",
+      "billingPeriod": "Billing period",
+      "targetTokenUrl": "JWT token URL (optional)",
+      "targetTokenUrlDesc": "If set, ConnectHub fetches a JWT from this URL using the target API client's credentials (OAuth2 client_credentials) and attaches it as a Bearer header instead of minting a PASETO. The token is cached until it expires.",
+      "sftpHost": "SFTP host",
+      "sftpPort": "Port",
+      "sftpPath": "Path to files",
+      "sftpUsername": "Username",
+      "sftpPassword": "Password (leave blank to keep current)",
+      "sftpPasswordSet": "A password is stored; enter a new one to replace it.",
+      "sftpPrivateKey": "SSH private key (PEM, optional)",
+      "sftpPrivateKeyDesc": "If both password and key are set, the key is tried first.",
+      "sftpPrivateKeySet": "A private key is stored; paste a new one to replace it."
+    },
+    "sftpHeading": "SFTP settings",
+    "sourceHeading": "Source (system that calls the broker)",
+    "targetHeading": "Target (system the broker forwards to)",
+    "noClientsTitle": "No active API clients for this municipality",
+    "noClientsBody": "Create at least one API client for this tenant (on the <b>API clients</b> page) before wiring up a connection — source and target credentials are picked from that list.",
+    "clientPickHint": "API clients are limited to the selected municipality. Clients bound to a specific application system only show up for that system; municipality-wide clients show for any system.",
+    "cardSource": "Source",
+    "cardTarget": "Target",
+    "cardBroker": "Broker endpoint",
+    "cardClient": "client: {{name}}",
+    "pickClientPlaceholder": "Pick a registered client",
+    "createdMessage": "Connection created",
+    "updatedMessage": "Connection updated",
+    "deletedMessage": "Connection deleted",
+    "activatedMessage": "Activated",
+    "updateFailed": "Update failed",
+    "createFailed": "Create failed"
+  },
+  "flows": {
+    "title": "Flows",
+    "addButton": "Add flow",
+    "modalTitleNew": "Add flow",
+    "modalTitleEdit": "Edit {{name}}",
+    "deleteConfirmTitle": "Delete flow \"{{name}}\"?",
+    "columns": {
+      "name": "Name",
+      "source": "Source",
+      "target": "Target",
+      "enabled": "Enabled"
+    },
+    "fields": {
+      "name": "Name",
+      "sourceMethod": "Source method",
+      "sourcePath": "Source path",
+      "targetMethod": "Target method",
+      "targetPath": "Target path",
+      "transform": "Transform (optional JSON field-map)",
+      "enabled": "Enabled"
+    },
+    "addedMessage": "Flow added",
+    "updatedMessage": "Flow updated",
+    "deletedMessage": "Flow deleted"
+  },
+  "transfers": {
+    "tabLabel": "Recent transfers",
+    "columns": {
+      "when": "When",
+      "path": "Path",
+      "status": "Status",
+      "http": "HTTP",
+      "duration": "Duration",
+      "correlation": "Correlation"
+    }
+  },
+  "apiClients": {
+    "title": "API clients",
+    "newButton": "New client",
+    "newTitle": "New API client",
+    "editTitle": "Edit {{clientId}}",
+    "columns": {
+      "displayName": "Display name",
+      "clientId": "Client ID",
+      "municipality": "Municipality",
+      "applicationSystem": "Application system",
+      "lastUsed": "Last used",
+      "status": "Status"
+    },
+    "fields": {
+      "municipality": "Municipality",
+      "applicationSystem": "Application system (optional)",
+      "displayName": "Display name",
+      "allowedScopes": "Allowed scopes",
+      "clientId": "Client ID (leave blank to auto-generate)",
+      "active": "Active"
+    },
+    "secretModalTitle": "Save the client secret",
+    "secretAlert": "This is the only time you will see this secret. Copy it now and store it safely — rotating it later will issue a new one.",
+    "copyButton": "Copy secret",
+    "secretField": "Client secret",
+    "createdMessage": "API client created — save the secret now",
+    "rotatedMessage": "Secret rotated — save it now",
+    "deletedMessage": "API client deleted",
+    "updatedMessage": "Updated",
+    "deleteConfirmTitle": "Delete \"{{name}}\"?",
+    "deleteConfirmBody": "This permanently removes the client credentials. Any application currently using them will no longer be able to obtain a token."
+  },
+  "billing": {
+    "title": "Billing",
+    "tabs": {
+      "overview": "Overview",
+      "plans": "Pricing plans",
+      "invoices": "Invoices",
+      "paymentMethod": "Payment method"
+    },
+    "overviewTitle": "Current usage and costs",
+    "generatedAt": "Updated: {{time}}",
+    "totalMonthly": "Total monthly cost",
+    "totalYearly": "Total yearly cost",
+    "municipalityTotal": "Total {{price}} / month",
+    "noData": "No billable connections yet.",
+    "columns": {
+      "connection": "Connection",
+      "plan": "Pricing plan",
+      "period": "Period",
+      "tier": "Tier",
+      "usage": "Transfers this period",
+      "price": "Price",
+      "status": "Status"
+    },
+    "period": {
+      "1": "Monthly",
+      "2": "Yearly"
+    },
+    "tierLabel": "{{min}} – {{max}}",
+    "tierUnlimited": "{{min}}+",
+    "noPlan": "No plan selected",
+    "overLimit": "Over limit",
+    "withinLimit": "Within limit"
+  },
+  "invoices": {
+    "title": "Invoices",
+    "generate": "Generate invoice",
+    "generateTitle": "New invoice",
+    "send": "Send",
+    "markPaid": "Mark as paid",
+    "cancel": "Cancel",
+    "download": "Download",
+    "noInvoices": "No invoices yet.",
+    "columns": {
+      "number": "Number",
+      "municipality": "Municipality",
+      "issued": "Issued",
+      "due": "Due",
+      "period": "Period",
+      "total": "Total",
+      "status": "Status"
+    },
+    "status": {
+      "0": "Draft",
+      "1": "Issued",
+      "2": "Sent",
+      "3": "Paid",
+      "4": "Overdue",
+      "5": "Cancelled"
+    },
+    "fields": {
+      "municipality": "Municipality",
+      "billingPeriod": "Billing period",
+      "periodStart": "Period start (optional)",
+      "periodEnd": "Period end (optional)"
+    },
+    "lineHeader": "Lines",
+    "lineColumns": {
+      "description": "Description",
+      "quantity": "Qty",
+      "unitPrice": "Unit price",
+      "total": "Total"
+    },
+    "summary": {
+      "subtotal": "Subtotal",
+      "vat": "VAT ({{rate}}%)",
+      "total": "Total"
+    },
+    "delivery": "Delivery note: {{note}}",
+    "generatedMessage": "Invoice created",
+    "sentMessage": "Invoice sent",
+    "paidMessage": "Invoice marked as paid",
+    "cancelledMessage": "Invoice cancelled",
+    "noPlans": "No connections with a pricing plan found on the selected billing period."
+  },
+  "paymentMethod": {
+    "title": "Payment method",
+    "description": "Choose how this municipality is billed for its connections.",
+    "method": "Payment method",
+    "types": {
+      "1": "Invoice",
+      "2": "Card",
+      "3": "Bank transfer"
+    },
+    "invoice": {
+      "email": "Invoice email",
+      "address": "Billing address",
+      "reference": "PO / EAN / CVR reference"
+    },
+    "card": {
+      "holder": "Card holder",
+      "last4": "Last 4 digits",
+      "expiryMonth": "Expiry month",
+      "expiryYear": "Expiry year",
+      "note": "We never store full card numbers. Use a payment gateway for actual card charging."
+    },
+    "bank": {
+      "registration": "Registration number",
+      "account": "Account number"
+    },
+    "selectMunicipality": "Select municipality",
+    "saveSuccess": "Payment method saved",
+    "noMethod": "No payment method registered yet."
+  },
+  "plans": {
+    "title": "Pricing plans",
+    "description": "The catalog of tiers that can be picked per connection.",
+    "newButton": "New plan",
+    "modalTitleNew": "New pricing plan",
+    "modalTitleEdit": "Edit {{name}}",
+    "columns": {
+      "name": "Name",
+      "range": "Transfer range",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "currency": "Currency",
+      "status": "Status",
+      "used": "Used by"
+    },
+    "fields": {
+      "name": "Name",
+      "description": "Description",
+      "minTransfers": "Min transfers",
+      "maxTransfers": "Max transfers (blank = unlimited)",
+      "monthlyPrice": "Monthly price",
+      "yearlyPrice": "Yearly price",
+      "currency": "Currency",
+      "active": "Active"
+    },
+    "createdMessage": "Pricing plan created",
+    "updatedMessage": "Pricing plan updated",
+    "deletedMessage": "Pricing plan deleted",
+    "deleteConfirmTitle": "Delete \"{{name}}\"?",
+    "deleteConfirmBody": "Plans referenced by connections can't be deleted. Deactivate instead.",
+    "deleteInUse": "Plan is in use by at least one connection.",
+    "usedByCount": "{{count}} connections"
+  },
+  "users": {
+    "title": "Users",
+    "newButton": "New user",
+    "newTitle": "New user",
+    "columns": {
+      "email": "Email",
+      "name": "Name",
+      "municipality": "Municipality",
+      "roles": "Roles",
+      "status": "Status"
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "displayName": "Display name",
+      "municipality": "Municipality",
+      "municipalityDesc": "Leave blank for cross-tenant admins (SystemAdmin only)",
+      "roles": "Roles"
+    },
+    "createdMessage": "User created",
+    "disabledMessage": "User disabled",
+    "enabledMessage": "User enabled",
+    "createFailed": "Failed to create user"
+  }
+}

@@ -1,0 +1,34 @@
+{
+    # Let's Encrypt contact (set via LE_EMAIL env in compose).
+    email {$LE_EMAIL}
+}
+
+# The public hostname (set via DOMAIN env in compose).
+{$DOMAIN} {
+    encode gzip zstd
+
+    # Everything the API owns. Order matters — these are matched before the
+    # SPA fall-through.
+    @api {
+        path /api/*
+        path /auth/*
+        path /connect/*
+        path /.well-known/openid-configuration
+        path /.well-known/jwks
+        path /swagger*
+    }
+    handle @api {
+        reverse_proxy api:8080 {
+            header_up X-Forwarded-Proto {scheme}
+            header_up X-Forwarded-Host  {host}
+            header_up X-Real-IP         {remote_host}
+        }
+    }
+
+    # SPA fall-through (HTML5 history → index.html for deep links).
+    handle {
+        root * /srv
+        try_files {path} /index.html
+        file_server
+    }
+}

@@ -1,0 +1,30 @@
+# Multi-stage build for the ConnectHub .NET 10 API.
+# Build context is the repo root (see docker-compose.yml).
+
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+WORKDIR /src
+
+# Copy only csproj files first for better Docker layer caching.
+COPY src/ConnectHub.Core/ConnectHub.Core.csproj                 src/ConnectHub.Core/
+COPY src/ConnectHub.Database/ConnectHub.Database.csproj         src/ConnectHub.Database/
+COPY src/ConnectHub.Application/ConnectHub.Application.csproj   src/ConnectHub.Application/
+COPY src/ConnectHub.Infrastructure/ConnectHub.Infrastructure.csproj src/ConnectHub.Infrastructure/
+COPY src/ConnectHub.Api/ConnectHub.Api.csproj                   src/ConnectHub.Api/
+RUN dotnet restore src/ConnectHub.Api/ConnectHub.Api.csproj
+
+# Now copy everything and publish.
+COPY src/ src/
+RUN dotnet publish src/ConnectHub.Api/ConnectHub.Api.csproj \
+    -c Release \
+    -o /app \
+    /p:UseAppHost=false
+
+FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+WORKDIR /app
+COPY --from=build /app ./
+
+# Listen on all interfaces on 8080 inside the container.
+ENV ASPNETCORE_URLS=http://0.0.0.0:8080
+EXPOSE 8080
+
+ENTRYPOINT ["dotnet", "ConnectHub.Api.dll"]
